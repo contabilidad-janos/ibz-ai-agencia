@@ -1,0 +1,917 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#f5f2eb" />
+  <title>IBZ AI — Automatización Inteligente que Multiplica tu Negocio</title>
+  <meta name="description" content="Transformamos tu empresa con automatizaciones de IA que eliminan el trabajo manual, reducen costes hasta un 80% y multiplican tus ingresos. Resultados garantizados en 30 días." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Noise texture overlay -->
+  <div class="noise" aria-hidden="true"></div>
+
+  <!-- Spotlight cursor light -->
+  <div class="spotlight" aria-hidden="true"></div>
+
+  <!-- Scroll progress bar -->
+  <div class="scroll-progress" aria-hidden="true"><div class="scroll-progress__fill"></div></div>
+
+  <!-- Custom cursor dot -->
+  <div class="cursor-dot" aria-hidden="true"></div>
+
+  <!-- ═══════════════ NAV ═══════════════ -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a href="#" class="logo" aria-label="IBZ AI inicio">
+        <span class="logo-mark">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M12 2L22 8.5V15.5L12 22L2 15.5V8.5L12 2Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+            <circle cx="12" cy="12" r="3" fill="currentColor"/>
+          </svg>
+        </span>
+        <span class="logo-text">IBZ<span class="logo-accent">/AI</span></span>
+      </a>
+      <ul class="nav-links" role="list">
+        <li><a href="#servicios">Servicios</a></li>
+        <li><a href="#proceso">Proceso</a></li>
+        <li><a href="#resultados">Resultados</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ul>
+      <a href="#contacto" class="btn-primary nav-cta">
+        <span>Consulta Gratis</span>
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </a>
+    </div>
+  </nav>
+
+  <!-- ═══════════════ HERO ═══════════════ -->
+  <section id="hero">
+    <div class="hero-bg" aria-hidden="true">
+      <div class="hero-grid"></div>
+      <div class="orb orb-1"></div>
+      <div class="orb orb-2"></div>
+      <canvas id="particle-canvas"></canvas>
+    </div>
+
+    <div class="hero-inner">
+      <div class="hero-content">
+        <div class="hero-eyebrow">
+          <span class="eyebrow-dot"></span>
+          <span class="eyebrow-mono">[ Agencia · Nº 01 IA · Ibiza ]</span>
+          <span class="eyebrow-divider"></span>
+          <span>+120 empresas automatizadas</span>
+        </div>
+
+        <h1 class="hero-title">
+          <span class="hero-line" data-split-words>Multiplica</span>
+          <span class="hero-line" data-split-words>tu negocio</span>
+          <span class="hero-line hero-line--accent">
+            <span class="line-prefix" data-split-words>con</span>
+            <span class="rotator" id="rotator" aria-label="Inteligencia Artificial, Agentes Autónomos, Flujos Inteligentes, Ventas Automáticas">
+              <span class="rotator-word gradient-text is-active">Inteligencia Artificial</span>
+              <span class="rotator-word gradient-text">Agentes Autónomos</span>
+              <span class="rotator-word gradient-text">Flujos Inteligentes</span>
+              <span class="rotator-word gradient-text">Ventas Automáticas</span>
+              <span class="rotator-word gradient-text">el Futuro</span>
+            </span>
+          </span>
+        </h1>
+
+        <p class="hero-subtitle">
+          Eliminamos el trabajo manual de tu empresa con automatizaciones de IA personalizadas.
+          <strong>Más ingresos. Menos costes. Sin fricciones.</strong>
+        </p>
+
+        <div class="hero-ctas">
+          <a href="#contacto" id="cta-hero-primary" class="btn-primary btn-xl">
+            <span>Automatiza mi Negocio</span>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+          <a href="#proceso" id="cta-hero-secondary" class="btn-ghost btn-xl">
+            <span class="play-icon" aria-hidden="true">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><polygon points="6,4 20,12 6,20"/></svg>
+            </span>
+            <span>Ver cómo funciona</span>
+          </a>
+        </div>
+
+        <div class="hero-meta">
+          <span class="meta-tag">⚡ ROI en 30 días</span>
+          <span class="meta-tag">🔒 GDPR Ready</span>
+          <span class="meta-tag">🤖 Powered by GPT-4o · n8n · Make</span>
+        </div>
+      </div>
+
+      <!-- Live dashboard widget -->
+      <div class="hero-widget-wrap">
+      <aside class="hero-widget" aria-label="Dashboard de automatizaciones en tiempo real">
+        <div class="widget-head">
+          <div class="widget-dots"><span></span><span></span><span></span></div>
+          <span class="widget-label">live · ibz-ai.dashboard</span>
+          <span class="widget-live"><span class="live-dot"></span>EN VIVO</span>
+        </div>
+        <div class="widget-body">
+          <div class="widget-row">
+            <span class="widget-key">Leads procesados hoy</span>
+            <span class="widget-val widget-val--accent" data-ticker="leads" data-ticker-start="847" data-ticker-step="1">847</span>
+          </div>
+          <div class="widget-row">
+            <span class="widget-key">Tareas automatizadas</span>
+            <span class="widget-val" data-ticker="tasks" data-ticker-start="12483" data-ticker-step="3">12,483</span>
+          </div>
+          <div class="widget-row">
+            <span class="widget-key">Horas/mes ahorradas</span>
+            <span class="widget-val" data-ticker="hours" data-ticker-start="1240" data-ticker-step="1">1,240</span>
+          </div>
+          <div class="widget-row">
+            <span class="widget-key">Ingresos generados</span>
+            <span class="widget-val widget-val--money" data-ticker="money" data-ticker-start="2840000" data-ticker-step="50" data-ticker-prefix="€">€2.840.000</span>
+          </div>
+          <div class="widget-chart">
+            <svg viewBox="0 0 200 60" preserveAspectRatio="none" class="chart-svg">
+              <defs>
+                <linearGradient id="chart-grad" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="#6366f1" stop-opacity="0.4"/>
+                  <stop offset="100%" stop-color="#6366f1" stop-opacity="0"/>
+                </linearGradient>
+              </defs>
+              <path class="chart-fill" d="M0,50 L20,42 L40,35 L60,38 L80,28 L100,22 L120,25 L140,15 L160,18 L180,8 L200,5 L200,60 L0,60 Z" fill="url(#chart-grad)"/>
+              <path class="chart-line" d="M0,50 L20,42 L40,35 L60,38 L80,28 L100,22 L120,25 L140,15 L160,18 L180,8 L200,5" fill="none" stroke="#6366f1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <div class="chart-pulse"></div>
+          </div>
+          <div class="widget-footer">
+            <span class="widget-tag">↗ +34% vs ayer</span>
+            <span class="widget-stamp">14:23:07 GMT+1</span>
+          </div>
+        </div>
+      </aside>
+      </div>
+    </div>
+
+    <div class="hero-scroll-cue" aria-hidden="true">
+      <span class="scroll-mono">SCROLL</span>
+      <div class="scroll-bar"><div class="scroll-bar-fill"></div></div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ DASHBOARD SHOWCASE — BENTO ═══════════════ -->
+  <section id="dashboard" class="dashboard-section">
+    <div class="container">
+      <div class="section-header section-header--split">
+        <div>
+          <span class="section-tag">[ Calculadora de ahorro ]</span>
+          <h2 class="section-title">Monta tu plan y mira <em>cuánto ahorras</em></h2>
+        </div>
+        <p class="section-subtitle section-subtitle--right">Activa las automatizaciones que necesitas y el panel calcula en vivo tu ahorro en dinero y horas. Cifras medias reales de nuestros clientes.</p>
+      </div>
+
+      <div class="dashboard-bento dashboard-bento--calc">
+        <!-- RESULTS PANEL -->
+        <article class="db-card db-card--main db-card--results">
+          <div class="db-window">
+            <div class="db-bar">
+              <div class="widget-dots"><span></span><span></span><span></span></div>
+              <span class="db-bar-label">ibz-ai.dashboard / ahorro estimado</span>
+              <span class="widget-live"><span class="live-dot"></span>EN VIVO</span>
+            </div>
+            <div class="db-body db-results-body">
+              <span class="db-result-label">Ahorro estimado con tu configuración</span>
+              <div class="db-result-money">
+                <span class="db-result-num" id="calc-money">4.000</span>
+                <span class="db-result-unit">€ / mes</span>
+              </div>
+              <div class="db-result-stats">
+                <div class="db-rstat">
+                  <span class="db-rstat-val" id="calc-hours">130</span>
+                  <span class="db-rstat-key">horas / mes ahorradas</span>
+                </div>
+                <div class="db-rstat">
+                  <span class="db-rstat-val db-rstat-val--accent" id="calc-year">€48.000</span>
+                  <span class="db-rstat-key">ahorro anual</span>
+                </div>
+                <div class="db-rstat">
+                  <span class="db-rstat-val" id="calc-fte">0,8</span>
+                  <span class="db-rstat-key">empleados equivalentes</span>
+                </div>
+              </div>
+              <div class="db-breakdown" id="calc-breakdown"></div>
+            </div>
+          </div>
+        </article>
+
+        <!-- PICKER -->
+        <article class="db-card db-card--picker">
+          <h3 class="db-picker-title">Añade automatizaciones</h3>
+          <p class="db-picker-sub">Toca para activar o desactivar.</p>
+          <div class="db-picker-list" id="calc-picker">
+            <button type="button" class="db-toggle is-on" data-money="2400" data-hours="80" aria-pressed="true">
+              <span class="db-toggle-icon">🤖</span>
+              <span class="db-toggle-info">
+                <span class="db-toggle-name">Bot de WhatsApp 24/7</span>
+                <span class="db-toggle-save">€2.400/mes · 80h</span>
+              </span>
+              <span class="db-toggle-switch" aria-hidden="true"></span>
+            </button>
+            <button type="button" class="db-toggle is-on" data-money="1600" data-hours="50" aria-pressed="true">
+              <span class="db-toggle-icon">🧾</span>
+              <span class="db-toggle-info">
+                <span class="db-toggle-name">Facturación automática</span>
+                <span class="db-toggle-save">€1.600/mes · 50h</span>
+              </span>
+              <span class="db-toggle-switch" aria-hidden="true"></span>
+            </button>
+            <button type="button" class="db-toggle" data-money="1100" data-hours="35" aria-pressed="false">
+              <span class="db-toggle-icon">📧</span>
+              <span class="db-toggle-info">
+                <span class="db-toggle-name">Email & seguimiento</span>
+                <span class="db-toggle-save">€1.100/mes · 35h</span>
+              </span>
+              <span class="db-toggle-switch" aria-hidden="true"></span>
+            </button>
+            <button type="button" class="db-toggle" data-money="900" data-hours="30" aria-pressed="false">
+              <span class="db-toggle-icon">📅</span>
+              <span class="db-toggle-info">
+                <span class="db-toggle-name">Gestión de citas</span>
+                <span class="db-toggle-save">€900/mes · 30h</span>
+              </span>
+              <span class="db-toggle-switch" aria-hidden="true"></span>
+            </button>
+            <button type="button" class="db-toggle" data-money="1900" data-hours="20" aria-pressed="false">
+              <span class="db-toggle-icon">🛒</span>
+              <span class="db-toggle-info">
+                <span class="db-toggle-name">Recuperar carritos</span>
+                <span class="db-toggle-save">€1.900/mes · 20h</span>
+              </span>
+              <span class="db-toggle-switch" aria-hidden="true"></span>
+            </button>
+            <button type="button" class="db-toggle" data-money="800" data-hours="25" aria-pressed="false">
+              <span class="db-toggle-icon">📊</span>
+              <span class="db-toggle-info">
+                <span class="db-toggle-name">Reportes & BI</span>
+                <span class="db-toggle-save">€800/mes · 25h</span>
+              </span>
+              <span class="db-toggle-switch" aria-hidden="true"></span>
+            </button>
+          </div>
+        </article>
+
+        <!-- CTA strip -->
+        <article class="db-card db-card--cta-strip">
+          <div class="db-cta-text">
+            <span class="db-cta-big" id="calc-cta-year">€48.000</span>
+            <span class="db-cta-label">de ahorro al año con tu configuración actual</span>
+          </div>
+          <a href="#contacto" class="btn-primary btn-xl">
+            <span>Quiero este plan</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ AGENTE IA EN ACCIÓN ═══════════════ -->
+  <section id="agente" class="agent-section">
+    <div class="container">
+      <div class="section-header section-header--split">
+        <div>
+          <span class="section-tag">[ Agente IA en acción ]</span>
+          <h2 class="section-title">Mira cómo trabaja <em>tu agente</em></h2>
+        </div>
+        <p class="section-subtitle section-subtitle--right">Cada lead se gestiona solo, de principio a fin, en segundos y sin intervención humana. Esto ocurre 24/7, también mientras duermes.</p>
+      </div>
+
+      <div class="agent-flow" id="agent-flow">
+        <article class="agent-step" data-i="0">
+          <span class="agent-node"><span class="agent-icon">📨</span></span>
+          <span class="agent-step-num">01</span>
+          <h3 class="agent-title">Entra un lead</h3>
+          <p class="agent-desc">Formulario web, WhatsApp o llamada perdida.</p>
+        </article>
+        <div class="agent-link" aria-hidden="true"></div>
+        <article class="agent-step" data-i="1">
+          <span class="agent-node"><span class="agent-icon">🤖</span></span>
+          <span class="agent-step-num">02</span>
+          <h3 class="agent-title">La IA lo califica</h3>
+          <p class="agent-desc">Analiza intención, urgencia y prioridad.</p>
+        </article>
+        <div class="agent-link" aria-hidden="true"></div>
+        <article class="agent-step" data-i="2">
+          <span class="agent-node"><span class="agent-icon">💬</span></span>
+          <span class="agent-step-num">03</span>
+          <h3 class="agent-title">Responde al instante</h3>
+          <p class="agent-desc">Mensaje personalizado, sin esperas.</p>
+        </article>
+        <div class="agent-link" aria-hidden="true"></div>
+        <article class="agent-step" data-i="3">
+          <span class="agent-node"><span class="agent-icon">📅</span></span>
+          <span class="agent-step-num">04</span>
+          <h3 class="agent-title">Agenda la cita</h3>
+          <p class="agent-desc">Sincroniza con tu calendario en tiempo real.</p>
+        </article>
+        <div class="agent-link" aria-hidden="true"></div>
+        <article class="agent-step" data-i="4">
+          <span class="agent-node"><span class="agent-icon">🗂️</span></span>
+          <span class="agent-step-num">05</span>
+          <h3 class="agent-title">Actualiza el CRM</h3>
+          <p class="agent-desc">Todo registrado. Cero trabajo manual.</p>
+        </article>
+      </div>
+
+      <div class="agent-footer">
+        <span class="agent-footer-badge"><span class="live-dot"></span>Tiempo medio de todo el flujo: <strong>&lt; 8 segundos</strong></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ LOGOS ═══════════════ -->
+  <section class="logos-section">
+    <p class="logos-label"><span class="dash">—</span> Confían en nosotros <span class="dash">—</span></p>
+    <div class="logos-static">
+      <div class="logo-tile">
+        <img src="assets/logos/juntos-farm.png" alt="Juntos Farm" loading="lazy"
+             onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
+        <span class="logo-tile-fallback">Juntos Farm</span>
+      </div>
+      <div class="logo-tile">
+        <img src="assets/logos/rapid-supermercado.png" alt="Rapid Supermercado" loading="lazy"
+             onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
+        <span class="logo-tile-fallback">Rapid Supermercado</span>
+      </div>
+      <div class="logo-tile">
+        <img src="assets/logos/macci-massages.png" alt="Macci Massages" loading="lazy"
+             onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
+        <span class="logo-tile-fallback">Macci Massages</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ PAIN → SOLUCIÓN ═══════════════ -->
+  <section class="pain-section">
+    <div class="container">
+      <div class="section-header section-header--left">
+        <span class="section-tag">[ El problema ]</span>
+        <h2 class="section-title">El trabajo manual <em>está matando</em> tu margen.</h2>
+      </div>
+      <div class="pain-grid">
+        <div class="pain-col pain-col--before">
+          <div class="pain-tag pain-tag--red">⚠ Sin automatización</div>
+          <ul class="pain-list" role="list">
+            <li>Empleados haciendo tareas repetitivas 8h al día</li>
+            <li>Errores humanos que cuestan miles de euros</li>
+            <li>Respuestas lentas que pierden clientes</li>
+            <li>Imposible escalar sin contratar más personal</li>
+            <li>Datos dispersos, sin visibilidad real</li>
+            <li>Competencia que avanza más rápido</li>
+          </ul>
+        </div>
+        <div class="pain-arrow" aria-hidden="true">
+          <svg width="80" height="40" viewBox="0 0 80 40" fill="none">
+            <path d="M0 20 L70 20 M55 5 L75 20 L55 35" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <div class="pain-col pain-col--after">
+          <div class="pain-tag pain-tag--green">✓ Con IBZ AI</div>
+          <ul class="pain-list pain-list--after" role="list">
+            <li>Procesos 100% automatizados 24/7</li>
+            <li>Cero errores humanos en operaciones críticas</li>
+            <li>Respuestas instantáneas con IA conversacional</li>
+            <li>Escala ilimitada sin añadir headcount</li>
+            <li>Dashboard en tiempo real de todo tu negocio</li>
+            <li>Ventaja competitiva brutal y sostenida</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ SERVICIOS — BENTO ═══════════════ -->
+  <section id="servicios" class="services-section">
+    <div class="container">
+      <div class="section-header section-header--split">
+        <div>
+          <span class="section-tag">[ Servicios ]</span>
+          <h2 class="section-title">Todo lo que necesitas para <em>automatizar y crecer</em></h2>
+        </div>
+        <p class="section-subtitle section-subtitle--right">Soluciones de IA y automatización hechas a medida para tu industria y objetivos específicos.</p>
+      </div>
+
+      <div class="bento-grid">
+        <!-- Featured: Agentes IA (grande, 2x2) -->
+        <article class="bento-card bento-card--featured">
+          <div class="bento-tag">★ Más Popular</div>
+          <div class="bento-icon-big">🤖</div>
+          <h3 class="bento-title">Agentes de IA Autónomos</h3>
+          <p class="bento-desc">Agentes inteligentes que gestionan leads, responden clientes, califican prospectos y cierran ventas mientras duermes. Tu equipo se enfoca en lo importante.</p>
+          <ul class="bento-features">
+            <li>Gestión de leads 24/7</li>
+            <li>Seguimiento automático</li>
+            <li>CRM integrado</li>
+            <li>Multicanal: WhatsApp · Email · Web</li>
+          </ul>
+          <a href="#contacto" class="btn-primary btn-sm bento-cta">
+            <span>Quiero este servicio</span>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+          <div class="bento-deco" aria-hidden="true"></div>
+        </article>
+
+        <!-- Procesos -->
+        <article class="bento-card">
+          <div class="bento-icon">⚡</div>
+          <h3 class="bento-title">Automatización de Procesos</h3>
+          <p class="bento-desc">Conectamos y automatizamos todos tus sistemas: ERP, CRM, facturación, logística con n8n y Make.</p>
+          <div class="bento-stack">
+            <span class="stack-pill">n8n</span>
+            <span class="stack-pill">Make</span>
+            <span class="stack-pill">Zapier</span>
+            <span class="stack-pill">+500 apps</span>
+          </div>
+          <a href="#contacto" class="bento-link">Saber más →</a>
+        </article>
+
+        <!-- Chatbots -->
+        <article class="bento-card">
+          <div class="bento-icon">💬</div>
+          <h3 class="bento-title">Chatbots & Asistentes IA</h3>
+          <p class="bento-desc">Chatbots entrenados con tu base de conocimiento que atienden mejor que cualquier humano.</p>
+          <div class="bento-stack">
+            <span class="stack-pill">GPT-4o</span>
+            <span class="stack-pill">Claude</span>
+            <span class="stack-pill">WhatsApp</span>
+          </div>
+          <a href="#contacto" class="bento-link">Saber más →</a>
+        </article>
+
+        <!-- BI -->
+        <article class="bento-card bento-card--wide">
+          <div class="bento-icon">📊</div>
+          <h3 class="bento-title">Business Intelligence con IA</h3>
+          <p class="bento-desc">Dashboards en tiempo real con IA predictiva que te dice qué va a pasar antes de que pase. Anticipa, no reacciones.</p>
+          <ul class="bento-features bento-features--inline">
+            <li>Dashboards live</li>
+            <li>Predicciones de ventas</li>
+            <li>Detección de anomalías</li>
+            <li>Reportes automáticos</li>
+          </ul>
+          <a href="#contacto" class="bento-link">Saber más →</a>
+        </article>
+
+        <!-- Marketing -->
+        <article class="bento-card">
+          <div class="bento-icon">✉️</div>
+          <h3 class="bento-title">Marketing Automation</h3>
+          <p class="bento-desc">Secuencias hiperpersonalizadas con IA que convierten prospectos en clientes.</p>
+          <div class="bento-stack">
+            <span class="stack-pill">Email</span>
+            <span class="stack-pill">SMS</span>
+            <span class="stack-pill">A/B test</span>
+          </div>
+          <a href="#contacto" class="bento-link">Saber más →</a>
+        </article>
+
+        <!-- CTA card -->
+        <article class="bento-card bento-card--cta">
+          <div class="bento-icon-big">🚀</div>
+          <h3 class="bento-title">¿Necesitas algo a medida?</h3>
+          <p class="bento-desc">Equipo de ingenieros de IA preparados para cualquier reto.</p>
+          <a href="#contacto" class="btn-primary btn-sm">
+            <span>Hablar con experto</span>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ PROCESO — BENTO ═══════════════ -->
+  <section id="proceso" class="process-section">
+    <div class="container">
+      <div class="section-header section-header--split">
+        <div>
+          <span class="section-tag">[ Cómo funciona ]</span>
+          <h2 class="section-title">De cero a <em>automatizado</em> en 4 pasos</h2>
+        </div>
+        <p class="section-subtitle section-subtitle--right">Un proceso probado en +120 empresas. Sin sorpresas, sin fricciones, con resultados medibles desde el primer mes.</p>
+      </div>
+
+      <div class="process-bento">
+        <article class="proc-card proc-card--lg">
+          <div class="proc-top">
+            <span class="proc-num">01</span>
+            <span class="proc-time">Semana 1</span>
+          </div>
+          <div class="proc-icon">🔍</div>
+          <h3 class="proc-title">Auditoría Gratuita</h3>
+          <p class="proc-desc">Analizamos tu empresa en profundidad: procesos, herramientas, cuellos de botella y oportunidades de automatización. Sin coste, sin compromiso.</p>
+        </article>
+
+        <article class="proc-card proc-card--dark">
+          <div class="proc-top">
+            <span class="proc-num">02</span>
+            <span class="proc-time">Semana 2</span>
+          </div>
+          <div class="proc-icon">🗺️</div>
+          <h3 class="proc-title">Plan de Automatización</h3>
+          <p class="proc-desc">Roadmap detallado con el ROI esperado y las automatizaciones priorizadas por impacto.</p>
+        </article>
+
+        <article class="proc-card">
+          <div class="proc-top">
+            <span class="proc-num">03</span>
+            <span class="proc-time">Semanas 3–5</span>
+          </div>
+          <div class="proc-icon">⚙️</div>
+          <h3 class="proc-title">Implementación Rápida</h3>
+          <p class="proc-desc">Desarrollamos e integramos todo con tu stack actual. Cero interrupciones.</p>
+        </article>
+
+        <article class="proc-card proc-card--lime">
+          <div class="proc-top">
+            <span class="proc-num">04</span>
+            <span class="proc-time">Mes 2+</span>
+          </div>
+          <div class="proc-icon">📈</div>
+          <h3 class="proc-title">Optimización Continua</h3>
+          <p class="proc-desc">Monitorizamos y mejoramos cada mes. Soporte ilimitado y actualizaciones incluidas.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ RESULTADOS ═══════════════ -->
+  <section id="resultados" class="results-section">
+    <div class="container">
+      <div class="section-header section-header--left">
+        <span class="section-tag">[ Casos de éxito ]</span>
+        <h2 class="section-title">Números reales de <em>clientes reales</em></h2>
+      </div>
+
+      <div class="results-bento">
+        <article class="result-card result-card--featured">
+          <div class="result-company">🏢 E-commerce · Moda</div>
+          <div class="result-metric">
+            <span class="result-number">+340<span class="result-num-sm">%</span></span>
+            <span class="result-label">ventas en 90 días</span>
+          </div>
+          <p class="result-desc">Automatizamos el seguimiento de carritos abandonados, upselling y atención al cliente con IA conversacional. El equipo de soporte se redujo a la mitad mientras las ventas se triplicaban.</p>
+          <div class="result-tags">
+            <span class="tag">Email Automation</span>
+            <span class="tag">Chatbot IA</span>
+            <span class="tag">Upselling</span>
+          </div>
+        </article>
+
+        <article class="result-card">
+          <div class="result-company">🏥 Clínica Dental · Salud</div>
+          <div class="result-metric">
+            <span class="result-number">−75<span class="result-num-sm">%</span></span>
+            <span class="result-label">tiempo administrativo</span>
+          </div>
+          <p class="result-desc">Citas, recordatorios, facturación y seguimiento post-consulta, todo automático.</p>
+          <div class="result-tags">
+            <span class="tag">Citas</span>
+            <span class="tag">WhatsApp Bot</span>
+          </div>
+        </article>
+
+        <article class="result-card result-card--dark">
+          <div class="result-company">🚚 Logística · Transporte</div>
+          <div class="result-metric">
+            <span class="result-number">€2.4<span class="result-num-sm">M</span></span>
+            <span class="result-label">ahorrados en ops</span>
+          </div>
+          <p class="result-desc">Rutas optimizadas con IA y gestión de flota en tiempo real.</p>
+          <div class="result-tags">
+            <span class="tag">Rutas IA</span>
+            <span class="tag">Dashboard BI</span>
+          </div>
+        </article>
+
+        <article class="result-card result-card--summary">
+          <div class="result-summary-grid">
+            <div class="result-summary-item">
+              <span class="result-summary-val">+120</span>
+              <span class="result-summary-label">empresas transformadas</span>
+            </div>
+            <div class="result-summary-item">
+              <span class="result-summary-val">4x</span>
+              <span class="result-summary-label">ROI promedio año 1</span>
+            </div>
+            <div class="result-summary-item">
+              <span class="result-summary-val">1.240h</span>
+              <span class="result-summary-label">ahorradas al mes</span>
+            </div>
+            <div class="result-summary-cta">
+              <a href="#contacto" class="btn-primary btn-sm">
+                <span>Quiero estos resultados</span>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              </a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ TESTIMONIOS ═══════════════ -->
+  <section class="testimonials-section">
+    <div class="container">
+      <div class="section-header section-header--left">
+        <span class="section-tag">[ Testimonios ]</span>
+        <h2 class="section-title">Lo que dicen nuestros <em>clientes</em></h2>
+      </div>
+
+      <div class="testimonials-bento">
+        <article class="testimonial-card testimonial-card--featured">
+          <div class="testimonial-quote-mark">"</div>
+          <div class="stars">★★★★★</div>
+          <p>"El ROI fue brutal. En 3 meses recuperamos 5 veces lo invertido. Nuestro chatbot de IA atiende 600 consultas diarias sin intervención humana y la satisfacción del cliente subió un 40%."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">AR</div>
+            <div>
+              <strong>Ana Rodríguez</strong>
+              <span>Directora Operaciones · MediSalud</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p>"En 6 semanas automatizaron toda nuestra gestión de leads. Generamos el doble de oportunidades con el mismo equipo."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">CM</div>
+            <div>
+              <strong>Carlos Mendoza</strong>
+              <span>CEO · TechVentures SL</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p>"Pensaba que la automatización era solo para grandes. Mi pequeña empresa ahora compite con gigantes."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">JP</div>
+            <div>
+              <strong>Javier Pérez</strong>
+              <span>Fundador · AgenciaCrea</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="testimonial-card testimonial-card--rating">
+          <div class="rating-big">4.9<small>/5</small></div>
+          <div class="rating-meta">
+            <div class="stars">★★★★★</div>
+            <span>Valoración media de +120 clientes</span>
+          </div>
+          <div class="rating-logos"><span>G2</span><span>Trustpilot</span><span>Google</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ FAQ ═══════════════ -->
+  <section id="faq" class="faq-section">
+    <div class="container faq-container">
+      <div class="section-header section-header--left">
+        <span class="section-tag">[ FAQ ]</span>
+        <h2 class="section-title">Preguntas <em>frecuentes</em></h2>
+      </div>
+
+      <div class="faq-list" id="faq-list">
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span class="faq-num">01</span>
+            <span class="faq-text">¿Cuánto tiempo tarda en verse el ROI?</span>
+            <span class="faq-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+            </span>
+          </button>
+          <div class="faq-answer">
+            <p>La mayoría de nuestros clientes ven retorno positivo en los primeros 30–60 días. En casos de automatización de ventas, algunos clientes han visto resultados en la primera semana. Garantizamos resultados medibles en 90 días o te devolvemos el dinero.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span class="faq-num">02</span>
+            <span class="faq-text">¿Necesito tener conocimientos técnicos?</span>
+            <span class="faq-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+            </span>
+          </button>
+          <div class="faq-answer">
+            <p>Para nada. Nos encargamos de todo: análisis, diseño, desarrollo, integración y mantenimiento. Tú solo defines tus objetivos de negocio y nosotros hacemos que pasen.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span class="faq-num">03</span>
+            <span class="faq-text">¿Funciona con mis herramientas actuales?</span>
+            <span class="faq-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+            </span>
+          </button>
+          <div class="faq-answer">
+            <p>Sí. Integramos con más de 500 aplicaciones: Salesforce, HubSpot, SAP, Shopify, WooCommerce, Google Workspace, Microsoft 365, y cualquier sistema con API. Si tienes un sistema legacy, también tenemos solución.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span class="faq-num">04</span>
+            <span class="faq-text">¿Qué pasa si algo falla?</span>
+            <span class="faq-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+            </span>
+          </button>
+          <div class="faq-answer">
+            <p>Contamos con monitorización 24/7 de todos los procesos. Si alguna automatización falla, recibirás una alerta inmediata y nuestro equipo lo resolverá en menos de 2 horas. Garantizamos un 99.9% de uptime.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span class="faq-num">05</span>
+            <span class="faq-text">¿Cuál es el precio mínimo?</span>
+            <span class="faq-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+            </span>
+          </button>
+          <div class="faq-answer">
+            <p>Cada proyecto es personalizado según tus necesidades. Ofrecemos desde paquetes de automatización básica para PYMEs hasta soluciones enterprise completas. La consulta inicial siempre es gratuita y sin compromiso.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span class="faq-num">06</span>
+            <span class="faq-text">¿Mis datos están seguros?</span>
+            <span class="faq-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>
+            </span>
+          </button>
+          <div class="faq-answer">
+            <p>Cumplimos con GDPR y todas las normativas de protección de datos. Tus datos nunca se comparten con terceros sin tu consentimiento. Usamos encriptación end-to-end y servidores en Europa.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ CTA FINAL ═══════════════ -->
+  <section id="contacto" class="cta-section">
+    <div class="cta-bg" aria-hidden="true">
+      <div class="orb orb-cta-1"></div>
+      <div class="orb orb-cta-2"></div>
+      <div class="cta-grid"></div>
+    </div>
+    <div class="container">
+      <div class="cta-inner">
+        <div class="cta-content">
+          <span class="section-tag">[ Empieza hoy ]</span>
+          <h2 class="cta-title" data-split-words>¿Listo para transformar tu empresa?</h2>
+          <p class="cta-subtitle">Agenda una consulta gratuita de 30 minutos con nuestros expertos. Sin ventas agresivas, solo valor real.</p>
+
+          <div class="cta-guarantees">
+            <div class="guarantee-item"><span class="check">✓</span> Consulta 100% gratuita</div>
+            <div class="guarantee-item"><span class="check">✓</span> Sin compromiso</div>
+            <div class="guarantee-item"><span class="check">✓</span> ROI garantizado en 90 días</div>
+          </div>
+
+          <div class="cta-trust">
+            <div class="trust-avatars">
+              <span class="trust-avatar">CM</span>
+              <span class="trust-avatar">AR</span>
+              <span class="trust-avatar">JP</span>
+              <span class="trust-avatar trust-avatar--more">+120</span>
+            </div>
+            <span class="trust-text">Empresas que ya están automatizadas con IBZ AI</span>
+          </div>
+        </div>
+
+        <div class="contact-form-wrap">
+          <div class="form-head">
+            <span class="form-label-mono">[ FORM-01 / Consulta gratuita ]</span>
+            <h3 class="form-title">Cuéntanos sobre tu negocio</h3>
+          </div>
+          <form class="contact-form" id="contact-form" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="nombre">Nombre *</label>
+                <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" autocomplete="given-name" required />
+              </div>
+              <div class="form-group">
+                <label for="empresa">Empresa *</label>
+                <input type="text" id="empresa" name="empresa" placeholder="Tu empresa" autocomplete="organization" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="email">Email *</label>
+              <input type="email" id="email" name="email" placeholder="tu@empresa.com" autocomplete="email" spellcheck="false" required />
+            </div>
+            <div class="form-group">
+              <label for="whatsapp">WhatsApp</label>
+              <input type="tel" id="whatsapp" name="whatsapp" placeholder="+34 600 000 000" autocomplete="tel" />
+            </div>
+            <div class="form-group">
+              <label for="reto">¿Cuál es tu mayor reto operativo?</label>
+              <select id="reto" name="reto">
+                <option value="">Selecciona…</option>
+                <option value="ventas">Generar y gestionar más ventas</option>
+                <option value="atencion">Atención al cliente 24/7</option>
+                <option value="procesos">Automatizar procesos internos</option>
+                <option value="datos">Análisis de datos y reportes</option>
+                <option value="marketing">Marketing y captación</option>
+                <option value="otro">Otro</option>
+              </select>
+            </div>
+            <button type="submit" id="form-submit" class="btn-primary btn-full btn-xl">
+              <span id="btn-text">Agendar Consulta Gratuita</span>
+              <span id="btn-loading" style="display:none;">Enviando…</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </button>
+            <p class="form-disclaimer">🔒 Sin spam. Protegido por GDPR.</p>
+          </form>
+          <div id="form-success" class="form-success" style="display:none;">
+            <div class="success-icon">🎉</div>
+            <h3>¡Solicitud recibida!</h3>
+            <p>Te contactaremos en menos de <strong>2 horas</strong> para confirmar tu consulta gratuita.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ FOOTER ═══════════════ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-mega">
+        <span class="footer-mega-text">IBZ/AI</span>
+      </div>
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <a href="#" class="logo" aria-label="IBZ AI">
+            <span class="logo-mark">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M12 2L22 8.5V15.5L12 22L2 15.5V8.5L12 2Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+                <circle cx="12" cy="12" r="3" fill="currentColor"/>
+              </svg>
+            </span>
+            <span class="logo-text">IBZ<span class="logo-accent">/AI</span></span>
+          </a>
+          <p>Transformamos empresas con automatizaciones de IA que generan resultados reales y medibles.</p>
+          <div class="footer-social">
+            <a href="#" aria-label="LinkedIn">in</a>
+            <a href="#" aria-label="Twitter/X">𝕏</a>
+            <a href="#" aria-label="YouTube">▶</a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <div class="footer-col">
+            <h4>Servicios</h4>
+            <ul>
+              <li><a href="#servicios">Agentes de IA</a></li>
+              <li><a href="#servicios">Automatización</a></li>
+              <li><a href="#servicios">Chatbots</a></li>
+              <li><a href="#servicios">Business Intelligence</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Empresa</h4>
+            <ul>
+              <li><a href="#proceso">Cómo Funciona</a></li>
+              <li><a href="#resultados">Casos de éxito</a></li>
+              <li><a href="#faq">FAQ</a></li>
+              <li><a href="#contacto">Contacto</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 IBZ/AI · Hecho con código & cariño en Ibiza</p>
+        <div class="footer-legal">
+          <a href="#">Privacidad</a>
+          <a href="#">Términos</a>
+          <a href="#">Cookies</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/lenis@1.1.18/dist/lenis.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>

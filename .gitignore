@@ -1,0 +1,32 @@
+# Dependencies
+node_modules/
+
+# Playwright artefactos locales (capturas, scripts de verificación, deps)
+.claude/node_modules/
+.claude/package.json
+.claude/package-lock.json
+.claude/snap.js
+.claude/*.png
+.claude/*.jpg
+
+# Memory (privado del usuario)
+.claude/memory/
+
+# OS / editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Env
+.env
+.env.local
+.env.*.local

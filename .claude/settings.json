@@ -1,0 +1,28 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:cloudtrading.es)",
+      "PowerShell(Start-Process \"c:\\\\Users\\\\junto\\\\Desktop\\\\PROYECTOS\\\\AGENCIA AUTOMATIZACIONES NEW SOFTWARE\\\\index.html\")",
+      "WebFetch(domain:www.igloo.inc)",
+      "Bash(git --version)",
+      "Bash(gh --version)",
+      "Bash(gh auth *)",
+      "PowerShell(gh --version)",
+      "PowerShell(gh auth status 2>&1)",
+      "PowerShell(git config --global user.name)",
+      "PowerShell(git config --global user.email)",
+      "Bash(ls -la \"c:/Users/junto/.claude/projects/c--Users-junto-Desktop-PROYECTOS-AGENCIA-AUTOMATIZACIONES-NEW-SOFTWARE/memory/\" 2>/dev/null || echo \"no memory dir\")",
+      "Read(//c/Users/junto/.claude/projects/c--Users-junto-Desktop-PROYECTOS-AGENCIA-AUTOMATIZACIONES-NEW-SOFTWARE/memory/**)",
+      "PowerShell(node --version)",
+      "PowerShell(npm --version)",
+      "PowerShell(npx --version)",
+      "PowerShell($env:NPM_CONFIG_YES='true'; npx --yes playwright --version 2>&1 | Select-Object -First 5)",
+      "PowerShell(npx --yes playwright install chromium 2>&1)",
+      "PowerShell($env:PLAYWRIGHT_BROWSERS_PATH = \"$env:LOCALAPPDATA\\\\ms-playwright\"; node \"c:\\\\Users\\\\junto\\\\Desktop\\\\PROYECTOS\\\\AGENCIA AUTOMATIZACIONES NEW SOFTWARE\\\\.claude\\\\snap.js\")",
+      "PowerShell($env:NPM_CONFIG_YES='true'; Set-Location \"c:\\\\Users\\\\junto\\\\Desktop\\\\PROYECTOS\\\\AGENCIA AUTOMATIZACIONES NEW SOFTWARE\\\\.claude\"; npm init -y 2>&1 | Select-Object -Last 2; npm install playwright --no-audit --no-fund --silent 2>&1 | Select-Object -Last 5)"
+    ],
+    "additionalDirectories": [
+      "c:\\Users\\junto\\.claude\\projects\\c--Users-junto-Desktop-PROYECTOS-AGENCIA-AUTOMATIZACIONES-NEW-SOFTWARE\\memory"
+    ]
+  }
+}
