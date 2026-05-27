@@ -1510,6 +1510,54 @@ body {
 .result-summary-label { font-size: 0.85rem; color: var(--ink-3); }
 .result-summary-cta { display: flex; justify-content: flex-end; }
 
+/* Placeholder card (mientras llegan los casos reales) */
+.result-card--placeholder {
+  grid-column: span 6;
+  background: linear-gradient(135deg, var(--bg-cream) 0%, var(--bg-surface) 100%);
+  border-style: dashed;
+  border-color: var(--line-strong);
+  padding: var(--space-10);
+}
+.result-placeholder-inner {
+  display: grid;
+  grid-template-columns: 1.6fr 1fr;
+  gap: var(--space-10);
+  align-items: center;
+  width: 100%;
+}
+.result-placeholder-title {
+  font-size: clamp(1.4rem, 2.2vw, 1.9rem);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+  color: var(--ink);
+  margin: var(--space-3) 0 var(--space-4);
+}
+.result-card--placeholder .result-desc { font-size: 1rem; }
+.result-card--placeholder .result-desc strong { color: var(--ink); font-weight: 700; }
+.result-card--placeholder .btn-primary { margin-top: var(--space-5); }
+.result-placeholder-clients {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.result-client-pill {
+  background: var(--bg-surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-full);
+  padding: 14px 22px;
+  font-size: 0.98rem;
+  font-weight: 600;
+  color: var(--ink);
+  text-align: center;
+  box-shadow: var(--shadow-xs);
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+.result-client-pill:hover { transform: translateX(3px); border-color: var(--ink); }
+@media (max-width: 720px) {
+  .result-placeholder-inner { grid-template-columns: 1fr; gap: var(--space-6); }
+}
+
 .result-company {
   font-family: var(--font-mono);
   font-size: 0.78rem;
